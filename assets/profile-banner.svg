@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270" role="img" aria-labelledby="t d">
+<title id="t">Ashrith Reddy Nemali</title>
+<desc id="d">AI and Data Science student, researcher and developer. A dark navy banner with an animated graph motif.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091526"/><stop offset=".62" stop-color="#142540"/><stop offset="1" stop-color="#162c4b"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39e5d0"/><stop offset="1" stop-color="#9eabff"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#4bb7cf" stop-opacity=".22"/><stop offset="1" stop-color="#4bb7cf" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#c6d5f4" stroke-opacity=".065" fill="none"/></pattern>
+  <clipPath id="clip"><rect width="960" height="270" rx="19"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="960" height="270" fill="url(#bg)"/>
+<rect width="960" height="270" fill="url(#grid)"/>
+<circle cx="820" cy="124" r="260" fill="url(#glow)"/>
+<path d="M0 269H960" stroke="url(#accent)" stroke-width="3"/>
+<rect x="34" y="34" width="5" height="28" rx="2.5" fill="#39e5d0"/>
+<text x="53" y="53" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#75e9e1">AI • DATA SCIENCE • ENGINEERING</text>
+<text x="43" y="123" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="46" fill="#f1f6ff" letter-spacing="-1.2">Ashrith Reddy Nemali</text>
+<text x="45" y="159" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#a4b8d5">AI research &amp; software development</text>
+<path d="M45 178H537" stroke="#6388b5" stroke-opacity=".5"/>
+<text x="45" y="205" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" fill="#d7e5fb">Amrita Vishwa Vidyapeetham · B.Tech AI &amp; Data Science</text>
+<text x="45" y="231" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#a4b8d5">Explainable AI  /  Graph learning  /  Data-intensive systems</text>
+<g fill="none" stroke="#8da7d7" opacity=".40" stroke-width="1.5">
+  <path d="M676 129 743 60 821 94 888 47M676 129 752 178 821 94 901 152 888 47M752 178 834 220 901 152M676 129 821 94M743 60 752 178M821 94 834 220"/>
+  <circle cx="821" cy="128" r="105" stroke-dasharray="4 9"/>
+  <circle cx="821" cy="128" r="126" stroke-opacity=".45"/>
+</g>
+<path d="M676 129 743 60 821 94 901 152 834 220" stroke="#39e5d0" stroke-width="2.4" stroke-dasharray="16 220" fill="none" opacity=".9"><animate attributeName="stroke-dashoffset" values="0;-236" dur="4s" repeatCount="indefinite"/></path>
+<g fill="#9eabff" stroke="#172e4b" stroke-width="3">
+<circle cx="676" cy="129" r="6"/><circle cx="743" cy="60" r="8"/><circle cx="752" cy="178" r="7"/><circle cx="888" cy="47" r="5"/><circle cx="901" cy="152" r="7"/><circle cx="834" cy="220" r="6"/>
+</g>
+<circle cx="821" cy="94" r="15" fill="#39e5d0" opacity=".25"><animate attributeName="r" values="12;22;12" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="821" cy="94" r="8" fill="#66fff0" stroke="#102c46" stroke-width="2"/>
+</g></svg>
