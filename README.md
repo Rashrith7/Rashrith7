@@ -1,25 +1,92 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Ashrith Reddy Nemali — AI and Data Science student, AI researcher and software developer" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Ashrith Reddy Nemali — final-year AI and Data Science student, AI and full-stack development" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-0f766e?style=for-the-badge&logo=github&logoColor=white)](https://rashrith7.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563eb?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashrith-reddy-83376632a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://rashrith7.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashrith-reddy-83376632a/)
 
-[About](#about-me) · [Projects](#selected-projects) · [Research](#research--publications) · [Skills](#technical-toolkit) · [Activity](#github-activity)
+
+[About](#about-me) · [Tech Stack](#tech-stack) · [Stats](#github-stats) · [Projects](#selected-projects) · [Research](#research--publications)
 
 </div>
 
 ## About me
 
-I am an undergraduate **Artificial Intelligence and Data Science** student at **Amrita Vishwa Vidyapeetham, Amritapuri** (2023–present). I enjoy solving real-world problems at the intersection of AI research, data engineering and software development.
+I'm a final-year **B.Tech Artificial Intelligence and Data Science** student (2023–2027) at **Amrita Vishwa Vidyapeetham, Amritapuri**.
 
-My interests include **explainable AI**, **graph neural networks**, **healthcare AI** and **neuro-symbolic learning systems**. I value building reproducible experiments and turning research ideas into usable applications.
+- My primary interest is **artificial intelligence and applied machine learning**.
+- I'm actively learning **backend development and full-stack engineering**, including APIs, databases and scalable application architecture.
+- I enjoy building **modern, intelligent and data-driven solutions** that solve real-world problems.
+- I'm open to research collaborations, innovative software projects and open-source contributions.
 
-| What I explore | What I build |
-| :--- | :--- |
-| Explainable AI and responsible machine learning | Retrieval-augmented AI applications |
-| Graph learning and multimodal data | Distributed analytics pipelines |
-| Biomedical and educational AI | Full-stack web systems and APIs |
+## Tech Stack
+
+Technologies I have worked with or am currently learning, grouped by area.
+
+**Languages & web foundations**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Artificial intelligence & data science**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0F766E?style=for-the-badge)
+
+**Backend & full-stack development**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=162C24)
+
+**Data engineering, cloud & development tools**
+
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-E0B100?style=for-the-badge&logo=apachehadoop&logoColor=222222)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=232F3E)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+<details>
+<summary><b>Research tools & topics I explore</b></summary>
+
+PyTorch Geometric, NetworkX, SHAP, LIME, explainable AI, graph neural networks, neuro-symbolic AI, Jupyter, scientific computing and model evaluation.
+
+</details>
+
+## GitHub Stats
+
+<div align="center">
+
+[![GitHub contribution streak](https://streak-stats.demolab.com/?user=Rashrith7&theme=github-dark-blue&hide_border=false&border_radius=10&ring=39E5D0&fire=39E5D0&currStreakLabel=39E5D0)](https://github.com/Rashrith7#js-contribution-activity-description)
+
+</div>
+
+[![RAG project latest commit](https://img.shields.io/github/last-commit/Rashrith7/Topic-Driven-RAG-System?style=flat-square&label=RAG%20project&color=0f766e)](https://github.com/Rashrith7/Topic-Driven-RAG-System/commits/main/)
+[![Analytics project latest commit](https://img.shields.io/github/last-commit/Rashrith7/BigData-Web-Log-Analytics?style=flat-square&label=Analytics%20project&color=2563eb)](https://github.com/Rashrith7/BigData-Web-Log-Analytics/commits/main/)
+[![Virtual labs latest commit](https://img.shields.io/github/last-commit/Rashrith7/Learning-Management?style=flat-square&label=Virtual%20labs&color=7c3aed)](https://github.com/Rashrith7/Learning-Management/commits/main/)
+
+[View public repositories](https://github.com/Rashrith7?tab=repositories) · [View GitHub contribution activity](https://github.com/Rashrith7#js-contribution-activity-description)
+
 
 ## Selected projects
 
@@ -106,7 +173,7 @@ Amrita Mind Brain Center (AMBC) · Jan 2026 – Apr 2026
 Contributed to AI-driven biomedical virtual lab modules through the Virtual Labs initiative, with a focus on physiology simulations, explainable learning analytics and symbolic reasoning.
 
 **B.Tech — Artificial Intelligence and Data Science**  
-Amrita Vishwa Vidyapeetham · Amritapuri, Kerala · 2023–present
+Amrita Vishwa Vidyapeetham · Amritapuri, Kerala · 2023–2027
 
 <details>
 <summary><b>Selected coursework & certifications</b></summary>
@@ -125,57 +192,8 @@ Selected certifications listed in my portfolio include:
 
 </details>
 
-## Technical toolkit
-
-**Languages & data**
-
-![Python](https://img.shields.io/badge/Python-244b74?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-9d431d?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-16568f?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-326690?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-235a97?style=flat-square&logo=typescript&logoColor=white)
-
-**AI & machine learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-b64b2c?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-b86813?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-25647d?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-315574?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-4e3e80?style=flat-square&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-18765e?style=flat-square&logo=opencv&logoColor=white)
-
-**Systems & engineering**
-
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-a65322?style=flat-square&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop%20HDFS-846019?style=flat-square&logo=apachehadoop&logoColor=white)
-![React](https://img.shields.io/badge/React-1d627a?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-252d3b?style=flat-square&logo=nextdotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-345d84?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-aa402b?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2375aa?style=flat-square&logo=docker&logoColor=white)
-
-<details>
-<summary><b>Additional tools and areas of interest</b></summary>
-
-Graph learning (PyTorch Geometric, NetworkX), model interpretability (SHAP, LIME), FAISS, LangChain, FastAPI, AWS (EC2/S3), REST APIs, MySQL and Jupyter.
-
-</details>
-
-## GitHub activity
-
-Follow my work through live repository update indicators and GitHub's native contribution history.
-
-[![RAG system latest commit](https://img.shields.io/github/last-commit/Rashrith7/Topic-Driven-RAG-System?style=flat-square&label=RAG%20system%20updated&color=0f766e)](https://github.com/Rashrith7/Topic-Driven-RAG-System/commits/main/)
-[![Web log analytics latest commit](https://img.shields.io/github/last-commit/Rashrith7/BigData-Web-Log-Analytics?style=flat-square&label=Log%20analytics%20updated&color=2563eb)](https://github.com/Rashrith7/BigData-Web-Log-Analytics/commits/main/)
-[![Virtual labs latest commit](https://img.shields.io/github/last-commit/Rashrith7/Learning-Management?style=flat-square&label=Virtual%20labs%20updated&color=7c3aed)](https://github.com/Rashrith7/Learning-Management/commits/main/)
-
-[Public repositories](https://github.com/Rashrith7?tab=repositories) · [Contribution activity](#js-contribution-activity-description)
-
-The native contribution graph and activity history below update automatically as I work.
-
 ## Let's connect
 
-I'm open to AI/ML research collaborations, engineering discussions, open-source work and interesting technical problems.
+I'm interested in AI, backend engineering, full-stack development and data-driven projects. Let's collaborate on practical, technically meaningful solutions.
 
-[Portfolio](https://rashrith7.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ashrith-reddy-83376632a/) · [GitHub repositories](https://github.com/Rashrith7?tab=repositories)
-
+[Portfolio](https://rashrith7.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ashrith-reddy-83376632a/)
