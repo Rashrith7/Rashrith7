@@ -163,18 +163,15 @@ Graph learning (PyTorch Geometric, NetworkX), model interpretability (SHAP, LIME
 
 ## GitHub activity
 
-<div align="center">
+Follow my work through live repository update indicators and GitHub's native contribution history.
 
-<a href="https://github.com/Rashrith7?tab=repositories">
-<img src="https://github-readme-stats.vercel.app/api?username=Rashrith7&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;hide=stars&amp;hide_rank=true" alt="GitHub public activity statistics" width="53%" />
-</a>
-<a href="https://github.com/Rashrith7?tab=repositories">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashrith7&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=5" alt="Languages in public repositories" width="43%" />
-</a>
+[![RAG system latest commit](https://img.shields.io/github/last-commit/Rashrith7/Topic-Driven-RAG-System?style=flat-square&label=RAG%20system%20updated&color=0f766e)](https://github.com/Rashrith7/Topic-Driven-RAG-System/commits/main/)
+[![Web log analytics latest commit](https://img.shields.io/github/last-commit/Rashrith7/BigData-Web-Log-Analytics?style=flat-square&label=Log%20analytics%20updated&color=2563eb)](https://github.com/Rashrith7/BigData-Web-Log-Analytics/commits/main/)
+[![Virtual labs latest commit](https://img.shields.io/github/last-commit/Rashrith7/Learning-Management?style=flat-square&label=Virtual%20labs%20updated&color=7c3aed)](https://github.com/Rashrith7/Learning-Management/commits/main/)
 
-</div>
+[Public repositories](https://github.com/Rashrith7?tab=repositories) · [Contribution activity](#js-contribution-activity-description)
 
-The native contribution graph and activity history below are updated by GitHub.
+The native contribution graph and activity history below update automatically as I work.
 
 ## Let's connect
 
