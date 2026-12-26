@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Ashrith Reddy Nemali — final-year AI and Data Science student, AI and full-stack development" />
+<img src="./assets/profile-banner-2027.svg" width="100%" alt="Ashrith Reddy Nemali — final-year AI and Data Science student, AI and full-stack development" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://rashrith7.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashrith-reddy-83376632a/)
